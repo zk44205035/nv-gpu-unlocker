@@ -4,8 +4,8 @@
 
 ## 下载
 
-- 直接下载：到 [Releases](../../releases) 下载最新版本（`NvUnlocker-v1.0.0-win-x64.zip`），**解压整个文件夹后**再双击 `NvUnlocker.exe`（`Assets` 文件夹需与 exe 放在一起）。
-- 仓库地址：<https://github.com/zk44205035/%E4%B8%80%E9%94%AE%E6%98%BE%E5%8D%A1%E5%BC%80%E6%A0%B8%E5%B7%A5%E5%85%B7>
+- 直接下载：到 [Releases](https://github.com/zk44205035/nv-gpu-unlocker/releases) 下载最新版本（`NvUnlocker-v1.0.0-win-x64.zip`），**解压整个文件夹后**再双击 `NvUnlocker.exe`（`Assets` 文件夹需与 exe 放在一起）。
+- 仓库地址：<https://github.com/zk44205035/nv-gpu-unlocker>（仓库名为 `nv-gpu-unlocker`，项目名「一键显卡开核工具」；GitHub 仓库名只允许 ASCII 字母、数字、`-`、`_`、`.`，不支持中文）
 - 分支：`main` 为稳定主干，`develop` 为开发分支。
 
 ## 功能

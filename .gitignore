@@ -1,0 +1,11 @@
+# Build outputs
+bin/
+obj/
+publish/
+*.user
+*.suo
+.vs/
+
+# IDE / local
+.workbuddy/
+*.log

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+  <rect width="680" height="420" fill="#f5f7fa"/>
+  <text x="340" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a1a2e">第 9 步：重要！断电后需要重做</text>
+
+  <!-- 左：有电（解锁生效） -->
+  <rect x="40" y="70" width="280" height="200" rx="12" fill="#eafaf1" stroke="#2ecc71" stroke-width="2"/>
+  <text x="180" y="105" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e8449">电脑开着（有电）</text>
+  <circle cx="180" cy="165" r="34" fill="#27ae60"/>
+  <text x="180" y="173" text-anchor="middle" font-size="24" fill="#ffffff">⚡</text>
+  <text x="180" y="220" text-anchor="middle" font-size="13" fill="#1e8449">解锁效果保持</text>
+  <text x="180" y="242" text-anchor="middle" font-size="12" fill="#555">性能提升一直有效</text>
+
+  <!-- 中间：断电 -->
+  <path d="M 330 170 L 370 170" stroke="#888" stroke-width="3" fill="none" marker-end="url(#c)"/>
+  <text x="350" y="150" text-anchor="middle" font-size="13" fill="#888">断电</text>
+
+  <!-- 右：断电（解锁失效） -->
+  <rect x="380" y="70" width="260" height="200" rx="12" fill="#fdecea" stroke="#e74c3c" stroke-width="2"/>
+  <text x="510" y="105" text-anchor="middle" font-size="16" font-weight="bold" fill="#c0392b">关机 / 断电</text>
+  <circle cx="510" cy="165" r="34" fill="#c0392b"/>
+  <text x="510" y="173" text-anchor="middle" font-size="24" fill="#ffffff">⚡</text>
+  <line x1="488" y1="143" x2="532" y2="187" stroke="#ffffff" stroke-width="5"/>
+  <text x="510" y="220" text-anchor="middle" font-size="13" fill="#c0392b">解锁效果消失</text>
+  <text x="510" y="242" text-anchor="middle" font-size="12" fill="#555">需要重新从 U 盘启动</text>
+
+  <!-- 底部说明 -->
+  <rect x="40" y="290" width="600" height="110" rx="12" fill="#ffffff" stroke="#c9d1e0" stroke-width="1.5"/>
+  <text x="340" y="322" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a2e">为什么这样？有什么好处？</text>
+  <text x="340" y="350" text-anchor="middle" font-size="13" fill="#333">解锁不会写进显卡，所以每次彻底断电后就恢复原样</text>
+  <text x="340" y="374" text-anchor="middle" font-size="13" fill="#333">好处：安全、可逆，不满意就拔掉 U 盘正常开机，一切回到原样</text>
+  <text x="340" y="398" text-anchor="middle" font-size="13" fill="#b06000">所以把 U 盘收好，想解锁的时候用它启动一次就行</text>
+
+  <defs>
+    <marker id="c" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#888"/>
+    </marker>
+  </defs>
+</svg>

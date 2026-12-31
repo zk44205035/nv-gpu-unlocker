@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+  <rect width="680" height="420" fill="#0d0d1a"/>
+  <text x="340" y="60" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffffff">第 6 步：看到这个画面，按空格或回车</text>
+
+  <!-- 终端风格界面 -->
+  <rect x="120" y="90" width="440" height="240" rx="8" fill="#0a0a14" stroke="#3a3a5c" stroke-width="1.5"/>
+  <text x="150" y="130" font-size="14" fill="#7fdbff">nv-uefi-unlocker  v2.3.0-rc7</text>
+  <text x="150" y="158" font-size="13" fill="#cccccc">=====================================</text>
+  <text x="150" y="188" font-size="13" fill="#b0b0b0">Target GPU : AD102 (RTX 4090)</text>
+  <text x="150" y="212" font-size="13" fill="#b0b0b0">Transaction : SS unlock + OVR</text>
+  <text x="150" y="242" font-size="13" fill="#b0b0b0">Mode       : volatile (断电即复原)</text>
+  <text x="150" y="286" font-size="15" fill="#f1c40f">按 [空格] 或 [回车] 开始执行</text>
+  <text x="150" y="312" font-size="12" fill="#888888">其他键或 30 秒无操作则取消并回到系统</text>
+
+  <!-- 键盘提示 -->
+  <rect x="120" y="350" width="200" height="52" rx="8" fill="#e8f0fe" stroke="#4a90d9" stroke-width="2"/>
+  <text x="220" y="382" text-anchor="middle" font-size="16" font-weight="bold" fill="#4a90d9">Space / Enter</text>
+
+  <rect x="360" y="350" width="200" height="52" rx="8" fill="#fff4e6" stroke="#f0a040" stroke-width="2"/>
+  <text x="460" y="372" text-anchor="middle" font-size="13" fill="#b06000">按了之后黑屏/卡住</text>
+  <text x="460" y="392" text-anchor="middle" font-size="13" fill="#b06000">是正常的，别断电</text>
+</svg>

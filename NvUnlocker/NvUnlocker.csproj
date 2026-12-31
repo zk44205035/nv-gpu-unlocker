@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AssemblyName>NvUnlocker</AssemblyName>
+    <RootNamespace>NvUnlocker</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>NVIDIA 一键开核工具</Product>
+    <Description>nv-uefi-unlocker 的 Windows 图形化封装工具</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Management" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Assets\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <!-- ssdiag 0.9.12（约 900KB）直接内嵌进主程序，避免发布时被过滤，也保证离线可用 -->
+    <Content Remove="Assets\tools\ssdiag-x86_64-windows-0.9.12.exe" />
+    <EmbeddedResource Include="Assets\tools\ssdiag-x86_64-windows-0.9.12.exe" LogicalName="NvUnlocker.ssdiag.exe" />
+    <!-- 应用图标同时内嵌一份，窗口左上角和任务栏直接用，避免依赖 exe 图标提取 -->
+    <EmbeddedResource Include="Assets\app.ico" LogicalName="NvUnlocker.app.ico" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+  <rect width="680" height="420" fill="#f5f7fa"/>
+  <text x="340" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a1a2e">第 4 步：插上 U 盘，软件自动制作启动盘</text>
+
+  <!-- 左侧 U 盘 -->
+  <rect x="60" y="100" width="120" height="220" rx="10" fill="#ffffff" stroke="#c9d1e0" stroke-width="1.5"/>
+  <text x="120" y="135" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a1a2e">U 盘</text>
+  <text x="120" y="158" text-anchor="middle" font-size="12" fill="#888">1GB 以上即可</text>
+  <rect x="85" y="175" width="70" height="90" rx="6" fill="#e8f0fe" stroke="#4a90d9" stroke-width="2"/>
+  <text x="120" y="215" text-anchor="middle" font-size="12" fill="#4a90d9">USB</text>
+  <rect x="100" y="265" width="40" height="22" rx="3" fill="#c9d1e0"/>
+  <text x="120" y="300" text-anchor="middle" font-size="12" fill="#b06000">⚠ 里面的文件</text>
+  <text x="120" y="318" text-anchor="middle" font-size="12" fill="#b06000">会先清空，请备份</text>
+
+  <!-- 箭头 -->
+  <path d="M 200 210 L 250 210" stroke="#4a90d9" stroke-width="3" fill="none" marker-end="url(#a3)"/>
+
+  <!-- 中间：软件主界面 -->
+  <rect x="260" y="90" width="260" height="240" rx="10" fill="#ffffff" stroke="#c9d1e0" stroke-width="1.5"/>
+  <rect x="260" y="90" width="260" height="36" rx="10" fill="#4a90d9"/>
+  <rect x="260" y="108" width="260" height="18" fill="#4a90d9"/>
+  <text x="390" y="114" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">一键开核工具</text>
+  <text x="290" y="155" font-size="12" fill="#333">检测到的显卡：RTX 4090（40系）</text>
+  <text x="290" y="180" font-size="12" fill="#333">目标 U 盘：E:\ [SanDisk]</text>
+  <rect x="290" y="200" width="200" height="40" rx="6" fill="#27ae60"/>
+  <text x="390" y="226" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">开始制作</text>
+  <!-- 进度条 -->
+  <rect x="290" y="258" width="200" height="16" rx="8" fill="#e8ecef"/>
+  <rect x="290" y="258" width="140" height="16" rx="8" fill="#4a90d9"/>
+  <text x="390" y="295" text-anchor="middle" font-size="12" fill="#555">正在制作 70%…</text>
+
+  <!-- 箭头 -->
+  <path d="M 540 210 L 590 210" stroke="#4a90d9" stroke-width="3" fill="none" marker-end="url(#a3)"/>
+
+  <!-- 右侧：完成状态 -->
+  <rect x="600" y="150" width="60" height="120" rx="8" fill="#eafaf1" stroke="#2ecc71" stroke-width="1.5"/>
+  <text x="630" y="195" text-anchor="middle" font-size="26" fill="#27ae60">✓</text>
+  <text x="630" y="222" text-anchor="middle" font-size="12" fill="#1e8449">制作</text>
+  <text x="630" y="240" text-anchor="middle" font-size="12" fill="#1e8449">完成</text>
+
+  <defs>
+    <marker id="a3" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4a90d9"/>
+    </marker>
+  </defs>
+</svg>

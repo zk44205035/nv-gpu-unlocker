@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+  <rect width="680" height="420" fill="#f5f7fa"/>
+  <text x="340" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a1a2e">第 1 步：点「开始测试」，看能不能开核</text>
+
+  <!-- 软件窗口 -->
+  <rect x="40" y="58" width="600" height="252" rx="10" fill="#ffffff" stroke="#c9d3e3" stroke-width="1.5"/>
+  <rect x="40" y="58" width="600" height="34" rx="10" fill="#2962ff"/>
+  <rect x="40" y="80" width="600" height="12" fill="#2962ff"/>
+  <text x="56" y="80" font-size="13" fill="#ffffff">NVIDIA 一键开核工具  ·  第 1 步：先测试显卡能不能开核（需要管理员权限）</text>
+
+  <!-- 说明行 -->
+  <text x="58" y="116" font-size="12" fill="#444444">运行官方测试工具 ssdiag-x86_64-windows-0.9.12.exe，它会读取显卡状态。</text>
+
+  <!-- 安全软件拦截提示 -->
+  <text x="58" y="138" font-size="12" fill="#c86e00">⚠ 火绒等安全软件可能拦截测试工具，导致测试失败。点这里查看处理办法</text>
+
+  <!-- 测试按钮 -->
+  <rect x="58" y="152" width="150" height="38" rx="6" fill="#2962ff"/>
+  <text x="133" y="176" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">开始测试（管理员）</text>
+
+  <!-- 测试结果 -->
+  <rect x="224" y="150" width="398" height="42" rx="6" fill="#e9f7ee" stroke="#27ae60" stroke-width="1.5"/>
+  <text x="238" y="176" font-size="13" font-weight="bold" fill="#1a8a44">✅ 测试结果：可以开核 —— 发现 2 个可回收的运算单元</text>
+
+  <!-- 不能开核结果 -->
+  <rect x="224" y="200" width="398" height="42" rx="6" fill="#fdecec" stroke="#d64545" stroke-width="1.5"/>
+  <text x="238" y="226" font-size="13" font-weight="bold" fill="#b52d2d">❌ 测试结果：不能开核 —— 后面的步骤不用做了</text>
+
+  <!-- UAC 提示 -->
+  <rect x="58" y="256" width="560" height="42" rx="6" fill="#fff8e1" stroke="#e0a800" stroke-width="1.2"/>
+  <text x="72" y="274" font-size="12" fill="#7a5a00">用户账户控制：是否允许此应用对你的设备进行更改？</text>
+  <rect x="472" y="266" width="60" height="24" rx="4" fill="#2962ff"/>
+  <text x="502" y="283" text-anchor="middle" font-size="12" fill="#ffffff">是（Y）</text>
+  <rect x="544" y="266" width="60" height="24" rx="4" fill="#e3e8f0"/>
+  <text x="574" y="283" text-anchor="middle" font-size="12" fill="#333333">否（N）</text>
+
+  <!-- 底部说明 -->
+  <rect x="40" y="330" width="286" height="62" rx="8" fill="#e8f0fe" stroke="#4a90d9" stroke-width="1.5"/>
+  <text x="183" y="355" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a4f8a">测试只需要几秒到半分钟</text>
+  <text x="183" y="377" text-anchor="middle" font-size="12" fill="#1a4f8a">只读取显卡状态，不会修改显卡</text>
+
+  <rect x="342" y="330" width="298" height="62" rx="8" fill="#fff4e6" stroke="#f0a040" stroke-width="1.5"/>
+  <text x="491" y="355" text-anchor="middle" font-size="13" font-weight="bold" fill="#b06000">如果测试没反应或报错</text>
+  <text x="491" y="377" text-anchor="middle" font-size="12" fill="#b06000">多半被火绒拦了：加白名单或临时退出后再测</text>
+</svg>

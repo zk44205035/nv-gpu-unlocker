@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+  <rect width="680" height="420" fill="#f5f7fa"/>
+  <text x="340" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a1a2e">第 7 步：等它自己回到系统</text>
+
+  <!-- 时间线流程 -->
+  <rect x="60" y="80" width="160" height="90" rx="10" fill="#e8f0fe" stroke="#4a90d9" stroke-width="2"/>
+  <text x="140" y="110" text-anchor="middle" font-size="13" font-weight="bold" fill="#4a90d9">① 执行解锁</text>
+  <text x="140" y="134" text-anchor="middle" font-size="12" fill="#555">可能黑屏几秒</text>
+  <text x="140" y="154" text-anchor="middle" font-size="12" fill="#555">画面卡住正常</text>
+
+  <path d="M 225 125 L 265 125" stroke="#4a90d9" stroke-width="3" fill="none" marker-end="url(#b)"/>
+
+  <rect x="270" y="80" width="160" height="90" rx="10" fill="#e8f0fe" stroke="#4a90d9" stroke-width="2"/>
+  <text x="350" y="110" text-anchor="middle" font-size="13" font-weight="bold" fill="#4a90d9">② 自动重启</text>
+  <text x="350" y="134" text-anchor="middle" font-size="12" fill="#555">不用按任何键</text>
+  <text x="350" y="154" text-anchor="middle" font-size="12" fill="#555">它会自己引导</text>
+
+  <path d="M 435 125 L 475 125" stroke="#4a90d9" stroke-width="3" fill="none" marker-end="url(#b)"/>
+
+  <rect x="480" y="80" width="160" height="90" rx="10" fill="#eafaf1" stroke="#2ecc71" stroke-width="2"/>
+  <text x="560" y="110" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e8449">③ 回到系统</text>
+  <text x="560" y="134" text-anchor="middle" font-size="12" fill="#1e8449">Windows 正常开机</text>
+  <text x="560" y="154" text-anchor="middle" font-size="12" fill="#1e8449">解锁已生效</text>
+
+  <!-- 异常处理 -->
+  <rect x="60" y="210" width="560" height="180" rx="10" fill="#fff4e6" stroke="#f0a040" stroke-width="1.5"/>
+  <text x="340" y="240" text-anchor="middle" font-size="15" font-weight="bold" fill="#b06000">卡住超过几分钟没反应怎么办？</text>
+  <text x="90" y="272" font-size="13" fill="#8a5a00">1. 长按电源键 5 秒以上，强制关机</text>
+  <text x="90" y="298" font-size="13" fill="#8a5a00">2. 把 U 盘拔掉</text>
+  <text x="90" y="324" font-size="13" fill="#8a5a00">3. 再按电源键正常开机，电脑会恢复正常</text>
+  <text x="90" y="356" font-size="13" fill="#8a5a00">4. 想再试一次就重新插 U 盘，从第 5 步开始</text>
+
+  <defs>
+    <marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4a90d9"/>
+    </marker>
+  </defs>
+</svg>
